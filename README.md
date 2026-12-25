@@ -51,12 +51,10 @@ I build websites for local businesses and web applications with PHP, JavaScript 
 
 ## Skills
 
-| | |
-|---|---|
-| **Front end** | HTML, CSS, JavaScript, React, Tailwind CSS |
-| **Back end** | PHP, Laravel, MySQL |
-| **Also** | Python, C#, Git, GitHub |
-| **Languages** | Arabic, Dutch, English |
+- **Front end:** HTML, CSS, JavaScript, React, Tailwind CSS
+- **Back end:** PHP, Laravel, MySQL
+- **Also:** Python, C#, Git, GitHub
+- **Languages:** Arabic, Dutch, English
 
 ## Contact
 
