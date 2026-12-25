@@ -16,6 +16,7 @@ Junior web developer and Software Development student in the Netherlands. I buil
 | Project | Description | Tech |
 |---|---|---|
 | [Electro Store](https://github.com/Raadwajeeh/electro-store) | Storefront with a cart and products from an API | React, Tailwind CSS |
+| [Hondenshop](https://github.com/Raadwajeeh/hondenshopnl) | Dog shop with accounts, a cart and product management | PHP, MySQL |
 | [RekenRace](https://github.com/Raadwajeeh/rekenrace) | Arithmetic racing game for primary school children | JavaScript |
 | [NeuroHand](https://github.com/Raadwajeeh/NeuroHand) | Word game controlled with hand movements | Python, MediaPipe |
 | [Zuul Tower](https://github.com/Raadwajeeh/text_adventure_game) | Text adventure for the console | C#, .NET |
