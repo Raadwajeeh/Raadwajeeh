@@ -1,16 +1,29 @@
-## Hi there 👋
+# Raad Al-Wajeeh
 
-<!--
-**Raadwajeeh/Raadwajeeh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior web developer and Software Development student in the Netherlands. I build websites for local businesses and web applications with PHP and JavaScript.
 
-Here are some ideas to get you started:
+[Website](https://raadwajeeh.com) · [Portfolio](https://raadwajeeh.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/raad-al-wajeeh/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Client websites
+
+| Project | Description | Links |
+|---|---|---|
+| Adieb Haarmode | Hair salon website in Dutch, English and Arabic | [Live](https://adiebhaarmode.nl) · [Code](https://github.com/Raadwajeeh/adiebhaarmode) |
+| Star Kapper | One-page barbershop website with WhatsApp contact | [Live](https://starkapper.nl) · [Code](https://github.com/Raadwajeeh/starkapper) |
+
+## Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| [Electro Store](https://github.com/Raadwajeeh/electro-store) | Storefront with a cart and products from an API | React, Tailwind CSS |
+| [RekenRace](https://github.com/Raadwajeeh/rekenrace) | Arithmetic racing game for primary school children | JavaScript |
+| [NeuroHand](https://github.com/Raadwajeeh/NeuroHand) | Word game controlled with hand movements | Python, MediaPipe |
+| [Zuul Tower](https://github.com/Raadwajeeh/text_adventure_game) | Text adventure for the console | C#, .NET |
+
+## Skills
+
+- **Front end:** HTML, CSS, JavaScript, React, Tailwind CSS
+- **Back end:** PHP, Laravel, SQL
+- **Other:** Python, C#, Git
+
+**Languages:** Arabic, Dutch, English
