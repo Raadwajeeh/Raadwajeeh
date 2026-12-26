@@ -79,7 +79,7 @@ Streurman, RAOZA and Allure Studio are still in preparation. The figures and ord
 
 | More projects | What it is | Built with |
 |---|---|---|
-| Study Monitor (private code) | Study timer that checks with the camera, on the device itself, whether you are at your desk; Windows and Android | Python, PySide6, MediaPipe, Kotlin |
+| [Study Monitor](https://github.com/Raadwajeeh/study-monitor) | Study timer that checks with the camera, on the device itself, whether you are at your desk; Windows and Android | Python, PySide6, MediaPipe, Kotlin |
 | [Electro Store](https://github.com/Raadwajeeh/electro-store) | Storefront with a cart and products from an API | React, Tailwind CSS |
 | [NeuroHand](https://github.com/Raadwajeeh/NeuroHand) | Word game you control with hand movements in front of a webcam | Python, MediaPipe |
 | [Zuul Tower](https://github.com/Raadwajeeh/text_adventure_game) | Text adventure for the console | C#, .NET |
