@@ -63,6 +63,20 @@ Streurman, RAOZA and Allure Studio are still in preparation. The figures and ord
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/Raadwajeeh/study-monitor"><img src="images/study-monitor.webp" width="100%" alt="Dashboard of Study Monitor with example data"></a>
+<h3>Study Monitor</h3>
+<p>Study timer that checks with the camera, on the device itself, whether you are at your desk. Windows and Android; Python, PySide6, MediaPipe and Kotlin.</p>
+<p><a href="https://github.com/Raadwajeeh/study-monitor">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Raadwajeeh/electro-store"><img src="images/electro-store.webp" width="100%" alt="Homepage of Electro Store"></a>
+<h3>Electro Store</h3>
+<p>Storefront with a cart and products from an API. React and Tailwind CSS.</p>
+<p><a href="https://github.com/Raadwajeeh/electro-store">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/Raadwajeeh/hondenshopnl"><img src="images/hondenshop.webp" width="100%" alt="Product list of the HondenShopNL web shop"></a>
 <h3>HondenShopNL</h3>
 <p>Web shop for dog products with accounts, a cart and an admin area for managing products. PHP and MySQL.</p>
@@ -79,8 +93,6 @@ Streurman, RAOZA and Allure Studio are still in preparation. The figures and ord
 
 | More projects | What it is | Built with |
 |---|---|---|
-| [Study Monitor](https://github.com/Raadwajeeh/study-monitor) | Study timer that checks with the camera, on the device itself, whether you are at your desk; Windows and Android | Python, PySide6, MediaPipe, Kotlin |
-| [Electro Store](https://github.com/Raadwajeeh/electro-store) | Storefront with a cart and products from an API | React, Tailwind CSS |
 | [NeuroHand](https://github.com/Raadwajeeh/NeuroHand) | Word game you control with hand movements in front of a webcam | Python, MediaPipe |
 | [Zuul Tower](https://github.com/Raadwajeeh/text_adventure_game) | Text adventure for the console | C#, .NET |
 | [Omanido](https://github.com/Raadwajeeh/omanido) | Security exercise: fixing a deliberately vulnerable banking app | PHP, MySQL |
